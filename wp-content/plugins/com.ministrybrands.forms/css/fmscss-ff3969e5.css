@@ -1,0 +1,6 @@
+
+	@font-face {
+		font-family:'Montserrat-UltraLight';
+		font-style:normal;
+		src: url(/wp-content/uploads/2015/07/Montserrat-UltraLight.otf);
+	}html body{font-weight:400;color:#616366 !important;font-size:12px;font-family:"Montserrat-UltraLight";}#mb-formbuilder-container .fbTheme label .optionname, #mb-formbuilder-container p {color:#616366;}

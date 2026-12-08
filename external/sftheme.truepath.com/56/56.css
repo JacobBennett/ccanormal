@@ -1,0 +1,887 @@
+@import url(https://fonts.googleapis.com/css?family=Raleway:400,300,700|Open+Sans:400,300,700|Montserrat:400,700);
+/*@import url(https://fonts.googleapis.com/css?family=Cinzel:400,300,700);*/
+
+@font-face {
+  font-family: Montserrat;
+  src: local("Montserrat"),
+       url(https://d2d735512y8kbj.cloudfront.net/fonts/Montserrat.otf);
+  font-weight: bold;
+}
+@font-face {
+  font-family: Montserrat-Bold;
+  src: local("Montserrat-Bold"),
+       url(/external/d2d735512y8kbj.cloudfront.net/fonts/Montserrat-Bold.otf);
+  font-weight: bold;
+}
+@font-face {
+  font-family: Montserrat-Light;
+  src: local("Montserrat-Light"),
+       url(/external/d2d735512y8kbj.cloudfront.net/fonts/Montserrat-Light.otf);
+}
+@font-face {
+  font-family: Montserrat-UltraLight;
+  src: local("Montserrat-UltraLight"),
+       url(/external/d2d735512y8kbj.cloudfront.net/fonts/Montserrat-UltraLight.otf);
+}
+
+html {
+	height: 100%;
+}
+body, textarea, input, select {
+	font: 12px/19px Montserrat-UltraLight,arial;
+	letter-spacing: 1px;
+}
+html body {
+	min-width:100px; /* Like 65,66 - what if sflb 3col messes up when smaller???*/
+}
+textarea, input, select {
+	color: #000;
+}
+input, select, textarea {
+	font-weight:bold;
+}
+body {
+	font-family: Montserrat-UltraLight,"Open Sans", Arial, sans-serif;
+	height: 100%;
+	background: #F3F4F5;
+	color:#2C2C2C;
+}
+body.home, .home h1, .home h2, .home h3, .home h4, .home h5, .home h6 {
+	color:#FFF;
+}
+#body_wrapper {
+	/*background: url('bottom-bg.png') fixed center bottom repeat-x;*/
+	/*min-height: 100%;*/
+}
+a, h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
+	color: #2C2C2C;
+}
+a {
+	text-decoration: underline;
+}
+#header {
+	height: 176px;
+}
+/* MAX height 950, rather than stretch with scrollbar on frontpage */
+#header .container,
+body #footer .container,
+body #logo,
+body #main_nav {
+	max-width: 950px;
+	width:100%;
+}
+#logo {
+	left: 0;
+	margin: 25px auto;
+	text-align: center !important; position:static;
+	width: 950px;
+}
+#logo img {
+	max-height: 80px;
+	max-width: 700px;
+}
+@media screen and (max-width: 720px)
+{
+	#logo img
+	{
+		max-width: 400px;
+	}
+	
+	body #logo a *
+	{
+		height: auto !important;
+		padding-left: 5px;
+	}
+}
+#logo a {
+	color: #000;
+	font: 40px/44px Montserrat-UltraLight,"Open Sans";
+	display:inline-block;vertical-align:top;/*forcenter, even without custom-adjust*/ 
+	/*Cinzel,Arial;*/
+}
+#logo a span {
+	padding:0;
+	/*padding-top: 60px;*/
+}
+#header .search {
+	background-color: rgb(223,223,223);
+	background-color: rgba(223, 223, 223, 0.2);
+	color:#fff;
+	height:22px;
+	-moz-border-radius:5px;
+	-webkit-border-radius:5px;
+	border-radius: 5px;
+	top: 21%; /*83px;*/
+	left: auto;
+	right: 0;
+	width: 160px;
+}
+#header .search input.search_inp {
+	font: 15px Raleway,arial,sans-serif;
+	padding: 3px 8px 1px 8px;
+	height:18px;
+	width:113px;
+}
+#header #searchsubmit {
+	background: url(search.png) no-repeat right center;
+	height:22px;
+	width:21px;
+}
+
+#main_nav {
+	display: inline-block;
+	font-size: 0;
+	height:auto;/*height: 56px; breaks detection*/
+	left:0;
+	padding: 0;
+	text-align: center;
+	top:-7px;
+	width:100%; /*950px;*/
+}
+#main_nav li {
+	display: inline-block;
+	float: none;
+	height: 28px;
+	margin: 0;
+	*display: inline; /*IE7 hack */
+}
+#main_nav li.home {
+	border: 0;
+}
+#main_nav li:hover {
+	background: transparent;
+	color: #000;
+}
+#main_nav li:hover a {
+	color: #000;
+}
+#main_nav li a {
+	font: 300 14px/28px Montserrat-UltraLight,"Open Sans", Arial, sans-serif;
+	color:#808080;
+	height: 28px;
+	/*padding:15px 15px 0 15px;*/
+	padding:0 15px 15px 15px;
+}
+#main_nav li.current_page_item, #main_nav li.current_page_item a,
+#main_nav li.current_page_parent, #main_nav li.current_page_parent a {
+	background: transparent;
+	color: #000;
+}
+#main_nav li a:hover {
+	color:#000;
+	background: transparent;
+}
+#main_nav li.current_page_parent ul.children ,
+#main_nav li.current_page_parent ul.sub-menu {
+}
+#main_nav ul.children ,
+#main_nav ul.sub-menu {
+	box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+	left: 0;
+	padding: 0;
+	text-align: left;
+	top: 32px;
+}
+#main_nav ul.children li ,
+#main_nav ul.sub-menu li {
+	border: 0;
+	display: block;
+	height: 28px;
+	padding: 0;
+}
+#main_nav ul.children li:hover,
+#main_nav ul.sub-menu li:hover{
+	background: transparent;
+	color: #000;
+	padding: 0;
+	margin: 0;
+}
+#main_nav ul.children li a ,
+#main_nav ul.sub-menu li a {
+	background:transparent;
+	color: #808080;
+	font-size: 13px;
+	font-weight: 300;
+	line-height: 28px;
+	height: 28px;
+	padding: 0 15px;
+	width: auto;
+}
+#main_nav ul.children li a:hover,
+#main_nav ul.sub-menu li a:hover{
+	background: transparent;
+	color: #000;
+	padding: 0 15px;
+}
+#main_nav ul.children li.current_page_item, #main_nav ul.children li.current_page_item a ,
+#main_nav ul.sub-menu li.current_page_item, #main_nav ul.sub-menu li.current_page_item a {
+	background: transparent;
+	color:#000;
+}
+#main_nav li.current_page_item ul.children li a ,
+#main_nav li.current_page_item ul.sub-menu li a {
+	background:transparent;
+}
+
+#gal_nav a {
+	background: url("gal_nav_dots.png") no-repeat scroll 0 0 transparent;
+}
+
+#content_container, #footerPage {
+	background: #fff;
+	max-width:950px;
+	width:100%;
+	/*overflow: hidden; */
+}
+#footerPage {
+	margin: 0 auto;
+}
+.gallery_container {
+	margin-bottom: 28px;
+	position: relative;
+	background:transparent;
+}
+#content_container .slideshow_container {
+	background: transparent;
+/*	background: url("gallery_shaddow.png") no-repeat scroll center 270px transparent; */
+}
+
+#content_container_inner {
+	/*border-spacing: 33px 0;*/
+	clear: both;
+	display: table;
+	/*margin: 0 0 30px -33px;*/
+	width:auto;
+}
+#content, #sidebar {
+	background: #FFF;
+	display: table-cell;
+	float: none;
+	height: 300px; /* this is for min-height. It will auto grow still */
+	padding: 0 0 0 0;
+	vertical-align: top;
+	width: 586px; max-width:586px;/*or subpage may grow to right*/
+}
+
+/*what
+#content > div {
+	width: 516px;
+}*/
+.post, div.page {
+	padding:0;
+}
+body.noWidgets #content_container_inner {
+	margin-bottom: 0;
+	width:100%;
+}
+body.noWidgets #content {
+	display: block;
+	height: auto;
+	width: 100%;
+	max-width:950px;
+}
+body .post img, body div.page img {
+	/*the usual 100% max may stretch when small window, looong separator image. This breaks slider seriously though.
+	max-width:100vw;
+	max-width:calc(100vw - 37px);*/
+}
+
+body.noWidgets #content > div {
+	width: auto;
+}
+body.home #content{
+	max-width:100%;
+}
+
+#sidebar {
+	display: table-cell;
+	float: none;
+	font: 15px/21px Montserrat-UltraLight,"Open Sans",arial;
+	margin: 0;
+	padding: 0 18px 30px;
+	vertical-align: top;
+}
+#sidebar ul.widgets {
+	width: 295px;
+}
+#sidebar a {
+	color: #000;
+}
+li.widget li, body div.widget.widget li{
+	border: 0;
+}
+li.widget h2, body div.widget.widget h2{
+	background: transparent;
+	border: 0;
+	font: bold 20px/23px Montserrat-UltraLight,"Open Sans",Arial;
+	padding: 2px 14px;
+	color: #000;
+}
+body.noWidgets #sidebar,
+body.home #sidebar
+{
+	display: none;
+}
+
+h1,h2,h3,h4,h5,h6 {
+	color: #2C2C2C;
+}
+
+.entry h1 {
+	font: bold 24px/28px Montserrat-Bold,"Open Sans",Arial;
+	margin: 0 0 2px;
+}
+.entry h2, h2.posttitle {
+	font: bold 18pt/24px Montserrat-Bold,"Open Sans",Arial;
+	margin: 6px 0 5px;
+}
+.entry h3 {
+	font: bold 8pt/16px Montserrat-Bold,"Open Sans",Arial;
+}
+.entry h4 {
+	font: bold 8pt/16px Montserrat-Bold,"Open Sans",Arial;
+}
+.entry h5 {
+	font: bold 8pt/16px Montserrat-Bold,"Open Sans",Arial;
+}
+.entry h6 {
+	font: bold 8pt/16px Montserrat-Bold,"Open Sans",Arial;
+}
+.post >.posttitle,
+.post >.postmeta {
+	padding:10px;
+}
+body.single.single-sermons .post.type-sermons >* {
+	padding-left:10px;
+	padding-right:10px;
+}
+body.single.single-sermons .post.type-sermons >img {
+	padding: 10px;
+}
+
+body.single.single-sermons .post.type-sermons >.mejs-container {
+	padding: 0;
+	max-width: calc(100% - 20px);
+	margin: 0 auto;
+}
+
+.sflb_section, .sflb_row .sflb_section[style*="background"] {
+	box-sizing: border-box;
+	padding:10px 20px;/*more that ususal!*/
+	/*word-wrap:break-word; breaks!*/
+}
+/*undo default post within page: */
+.entry .type-post >.entry .sflb_section {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+body.search-results #content >* {
+	padding:3px 10px;
+}
+
+#footer {
+	height: 50px;
+}
+#footer .container >ul{
+	width:calc(100% - 38px);
+	text-align:center;
+}
+body.withFootPage #body_wrapper #footer .container {
+	padding:0;
+}
+body.withFootPage .fl_l {
+	top: -20px;
+}
+#body_wrapper #footer .container {
+/*	width: 950px;*/
+	max-width:none;
+	padding: 14px 0 0;
+}
+#footer .container #footer_nav
+{
+	float: none;
+	text-align:center;
+}
+
+#footer .container >p.fl_l {
+	float: right;
+	width: 24px;
+	margin:0;
+	display:inline;
+	position:relative;
+	top:-17px;
+	right:10px;
+}
+#footer .container >ul li a{
+	color: #808080;
+}
+#footer .container >ul li a:hover,
+#footer .container >ul li.current_page_item a {
+	color: #000;
+}
+#footer .container >ul a {
+	text-decoration:none;
+	color: #808080;
+	font: 300 14px/22px Montserrat-UltraLight,"Open Sans",Arial;
+}
+#footer .fl_l a {
+    background: url("/external/sftheme.truepath.com/css/sf-logo16-black.png") no-repeat scroll 0 0 / 20px;
+	width:30px;
+	margin:0 0 0 4px;
+}
+#footer .fl_l.with_text ~ #footer_nav {
+	width:100%;
+}
+#footer .fl_l.with_text a {
+	width: auto;
+	color: #000 !important;
+}
+#footer .fl_l.with_text.black a {
+	color:#000 !important;
+}
+
+@media screen and (max-width: 480px) {
+	body #logo a * {
+		max-width: 100%;/*#1399*/
+		height: auto !important;
+		padding-left:0px;
+	}
+	body.mobileOn.menuOverflow #logo {
+		max-width: 100%;
+	}
+	body.mobileOn #header, body.mobileOn .gallery_container {
+		background: transparent;
+	}
+	body.mobileOn #main_nav {
+		/*background:#052433;
+		border-bottom: 3px solid #53341E;
+		border-top: 3px solid #53341E; from old template*/
+		width:auto;
+	}
+	body.mobileOn #content_container {
+		margin:0;
+	}
+	body.mobileOn #content_container_inner {
+		border-spacing: 0;
+		display: block;
+	}
+	body.mobileOn #content, body.mobileOn #sidebar {
+		display: block;
+		height: auto !important;
+		padding:0;
+	}
+	body.mobileOn #content > div {
+		width: auto;
+	}
+	body.mobileOn #sidebar ul.widgets {
+		margin: 15px 0 0;
+		width: auto;
+	}
+	body.mobileOn li.widget {
+		margin: 0;
+		padding: 30px 0 40px;
+	}
+	body.mobileOn #footer .container {
+		height: 42px;
+	}
+	body.mobileOn #footer .container >p.fl_l {
+		float: none;
+		width: 100%;
+		position:relative;
+		top:-5px;
+		right:0px;
+	}
+	body.mobileOn #footer .container >p.fl_l a{
+		margin-left:auto;
+		margin-right:auto;
+		display:block;
+	}
+	body.mobileOn .fl_l {
+		margin: 10px 0 0;
+	}
+	body.mobileOn #footer .mobile_toggle {
+		top: -8px;
+		position: relative;
+	}
+	#slideshow {
+		height: auto;
+	}
+	/*consistent with nonmobile:*/
+	body.mobileOn .post, body.mobileOn div.page {
+		padding:0;
+	}
+	body.mobileOn #gal_nav > a:first-child:last-child {/*single-child bogus link, shouldn't add height.*/
+		display:none;
+	}
+	body.mobileOn #gal_nav {/*but don't let nav completely collapse:*/
+		min-height:5px;
+	}
+	body.mobileOn #logo, body.mobileOn #logo span{
+		text-align:center !important; /*Always centered*/
+	}
+}
+
+/* Differences from 55: */
+body.home #content_container,
+body.home #footerPage {
+	width:100%; max-width:100%;
+}
+body.home #content_container_inner,
+body.home #content {
+	width:100%;
+	border-spacing:0;
+	margin:0;
+}
+#content {
+	padding:0;/*full width even mobile*/
+}
+body.home .gallery_container {
+float:none;
+}
+body.home .gallery_container #slideshow {
+margin: 0 auto;
+}
+
+/* Coolbanner page top banner*/
+.plBannerContainer {
+	/*padding-top:82px;
+	margin-bottom:-82px; does this do anything*/
+	z-index:0;
+}
+.plBanner {
+	width:100%;
+	min-height:200px;
+	max-height:900px;
+	background:#FFF;/* because transparent -> normal bg doesn't tile-effect well.*/
+	background-attachment: initial !important;
+}
+#body_wrapper .sfPagePrev, #body_wrapper .sfPageNext {
+  display:block; width:30px; height:45px;
+  position:absolute;
+
+  font: 23px/28px Open Sans-serif;
+  color: #FFF !important;
+  text-align: center;
+  padding: 7px;
+  line-height:45px;
+}
+.sfPagePrev {
+  background: #000;
+  background: rgba(0,0,0,0.7);
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+  left:0; top:50%;
+}
+.sfPageNext {
+  background: #000;
+  background: rgba(0,0,0,0.7);
+  border-radius: 10px 0 0 10px;
+  cursor: pointer;
+  right:0; top:50%;
+}
+.plBannerContainer {
+	height:80%; /* before others load and change - perhaps may fix the inital rare jumpiness?*/
+}
+/* custom bg on home - shouldn't be, but just in case - remove seems to not remove completely */
+body.home #content >.page >.SFPLOverlay {
+	position:absolute;
+}
+/*with body.home, too specific, no centering topslider*/
+.home .sflb_row {
+	margin:0;
+}
+.home .sfnavpage .sflb_section/*,
+.cycle2-slideshow*/ {
+	/*for home white text*/
+	background:#31939A;
+}
+.sfbannerpage {
+	color:#806753;
+}
+body.home .sfbannerpage {
+	background-position: 50% 50%;
+}
+/*body.home .sfbannerpage #content {
+	background:transparent;
+}*/
+body.home .sflb_row >.sflb_section {
+	padding:20px;/* or 40? */
+}
+body.home .sflb_6_6 .sflb_section{
+	width:50%;
+	margin-left:0;
+}
+
+/* custom menu thing */
+@media screen and (max-width: 480px) {
+	body.mobile #content_container {
+		width:100%;
+	}
+	body.mobileOn #main_nav {
+		min-width:70%;
+		position:absolute;
+		margin: -10px 0 0 0;
+		top:92px;
+		bottom:auto;
+		/*position:fixed;
+		background:#fff;
+		top:0px; left:0px; bottom:0;*/
+		border:1px solid #F6F6F6;
+	}
+	body.mobileOn #main_nav:before {
+		content:' ';
+		background:url(menu-close.png);
+		background-size:20px; width:20px; height:20px;
+		display:block;
+		padding:5px;
+		cursor: pointer;
+	}
+	body.mobileOn .sfnavpage .sflb_section:first-of-type {
+		margin-top:20px !important;/*overwrite merge-down, even.*/
+	}
+
+	body.mobileOn #header #mobile_nav li.menu_btn {
+		width:100%;
+		background:url(menu-icon.png) #000 3px 48% no-repeat;
+		background-size:20px;
+	}
+	body.mobileOn #header #mobile_nav .home_btn {
+		display:none;
+	}
+	body.mobileOn #header #main_nav li {
+		border-bottom:1px solid #F6F6F6;
+	}
+	body.mobileOn #header #main_nav li:hover {
+		background:#DDD;
+		border-bottom:1px solid #F6F6F6;
+	}
+	body.mobileOn #header #main_nav li,
+	body.mobileOn #header #main_nav li a {
+		height:50px; line-height:50px;
+	}
+	body.mobileOn #header #mobile_nav .search_btn {
+		position:absolute;
+		bottom:0;
+		right:0;
+		background:url("menu-search.png") no-repeat scroll 100% 3px;
+		background-size:26px;
+	}
+	body.mobileOn #header .search {
+		position:absolute;
+		bottom:0; margin:0;
+		left:30px;
+		width:60%;
+	}
+	body.mobileOn  #header input.search_inp {
+		color:#fff;
+		width:100%;
+	}
+	body.mobileOn #searchsubmit {
+		display:none;
+	}
+}
+
+/*duplicate of above - yet with mobileOverflow:*/
+body.menuOverflow #main_nav {
+	min-width:70%; width:auto;
+	position:absolute;
+	margin: -10px 0 0 0;
+	top:90%; /*old browsers*/
+	top:calc(100% - 50px);
+	bottom:auto;
+	z-index:10;
+	/*position:fixed;
+	background:#fff;
+	top:0px; left:0px; bottom:0;*/
+	border:1px solid #F6F6F6;
+}
+body.menuOverflow #main_nav:before {
+	content:' ';
+	background:url(menu-close.png) no-repeat scroll 50% 50%;
+	background-size:20px; width:40px; height:40px;
+	display:block;
+	padding:5px;
+}
+
+body.menuOverflow #header #mobile_nav li.menu_btn {
+	width:100%;
+	background:url(menu-icon.png) #000 20px 48% no-repeat;
+	background-size:20px;
+	border:none;
+}
+body.menuOverflow #header #mobile_nav .home_btn,
+#mobile_nav .menuWord {
+	display:none;
+}
+/*body.menuOverflow #header #main_nav li {
+	border-bottom: 2px solid #1D1D26;
+}*/
+body.menuOverflow #header #main_nav li:hover {
+	background:#F6F6F6;/*if no alpha*/
+	background:rgba(0,0,0,0.2);
+}
+body.menuOverflow #header #main_nav li,
+body.menuOverflow #header #main_nav li a {
+	height:50px; line-height:50px;
+}
+body.menuOverflow #header #mobile_nav .search_btn {
+	position:absolute;
+	bottom:0;
+	right:15px;
+	background:url("menu-search.png") no-repeat scroll 100% 12px;
+	border-right:none;
+	background-size:26px;
+}
+body.menuOverflow #header .search {
+	position:absolute;
+	bottom:15px; top:auto;
+	left:49px;
+	width:80%;
+	width:calc( 100% - 100px );
+	display:none;
+}
+body.menuOverflow  #header input.search_inp {
+	color:#fff;
+	width:100%;
+}
+body.menuOverflow #searchsubmit {
+	display:none;
+}
+
+/*Similar to template mobile.css for this specific overflow:*/
+	#header {
+		height: auto;
+		/*makes unnecessary scrollbar sometimes:
+		margin: 0 -8px;
+	    padding: 0 8px;*/
+	}
+	#header .container {
+		height: auto;
+		width: auto;
+	}
+	body.menuOverflow  #logo {
+		height: auto;
+		margin: 20px 0;
+		padding: 0;
+		position: static;
+		width: 100%;
+	}
+	body.menuOverflow  #logo a span, 
+	body.menuOverflow  #logo a ,
+	/*for specificity, not off-screen from customization:*/
+	body.menuOverflow  #logo a {
+		margin: 0;
+		padding: 0;
+		position: static;
+	}
+	body.menuOverflow  #logo a {
+		max-width:100%;/*Opera mobile*/
+		overflow:hidden;/*or wide image may stretch mobile*/
+	}
+	body.menuOverflow #header #mobile_nav {
+		display: block;
+		margin: 16px auto 0 auto;
+		height: 50px;
+		width:100%;
+	}
+	body.menuOverflow #header #mobile_nav ul {
+		margin: 0;
+	}
+	body.menuOverflow #header #mobile_nav li {
+		background: #333 url('css/mobile_nav.png') no-repeat center center;
+		display: block;
+		float: left;
+		height: 50px;
+		margin: 0;
+		padding: 0;
+		width: 33%;
+	}
+	body.menuOverflow #header #mobile_nav li a {
+		display: block;
+		height: 100%;
+		width: 100%;
+	}
+
+	body.menuOverflow #main_nav {
+		display: none;
+		height: auto;
+		float: none;
+		margin: 0 0 10px;
+		padding: 0;
+		background:#FFF;
+		box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+		/*position: static;
+		width: 100%;*/
+	}
+	body.menuOverflow #main_nav li {
+		/*border-bottom: 1px solid #F6F6F6;*/
+		clear: both;
+		display: block;
+		float: none;
+		height: 28px;
+		margin: 0;
+		padding: 0;
+		text-align: left;
+	}
+	body.menuOverflow #main_nav li a {
+		font-size: 15px;
+		line-height: 28px;
+		float: none;
+		height: 28px;
+		padding: 0 10px;
+		width: auto;
+	}
+	body.menuOverflow #main_nav ul.sub-menu {
+		-moz-box-shadow: none;
+		-webkit-box-shadow: none;
+		box-shadow: none;
+		border: 0;
+		/*border-top: 1px solid #333;*/
+
+		padding: 0;
+		position: relative;
+		top: 0;
+		width: 100%;
+		z-index: 0;
+	}
+	
+	body.menuOverflow #main_nav li.current_page_parent ul.sub-menu {
+		display: block;
+	}
+	body.menuOverflow #main_nav ul.sub-menu li {
+		height: 28px;
+		padding: 0;
+		border:none;
+	}
+	body.menuOverflow #main_nav ul.sub-menu li a, 
+	body.menuOverflow #main_nav ul.sub-menu li a:hover {
+		line-height: 28px;
+		height: 28px;
+		padding: 0 35px;
+		width: auto;
+	}
+
+/* content color making stripe on single-slider-pages as previewed in banners sidekick nonadmin */
+body.single.single-sfbannerpage #content_container,
+body.single.single-sfbannerpage #content {
+	background:transparent;
+}
+
+body.thumbLeft #content >.post .thumbnail.Top, body.thumbLeft .post .thumbnail.Top {
+	margin-left:20px;
+]
+
+/*facebook button*/
+.fb-container
+{
+	padding-left:20px;
+}
+
+
+
+/*for preview within demo sliders list*/
+body.single.single-sfbannerpage #demo_header,
+body.single.single-sfbannerpage #demo_slide {
+	display: none;
+}
